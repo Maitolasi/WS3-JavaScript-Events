@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Named Function Demo</title>
+</head>
+<body>
+    <h1>Named Function Demo</h1>
+    <p> What is the name of your browser?</p>
+    <button onclick="myFunction()">Try it</button>
+    <p id="Demo"></p> <!--Output Area-->
+    <script>
+        function myFunction() {
+            // Obtain browser informatiion using navigator (BOM)
+            document.getElementById("Demo").innerHTML = "Name is " + navigator.appName;
+            <!--Writes to page-->
+            
+            document.write("<br>Code name is " + navigator.appCodeName);
+
+        }
+    </script>
+</body>
+</html>

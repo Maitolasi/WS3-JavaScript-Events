@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Listeners</title>
+</head>
+<body>
+    <h1 id="myh1">Click me!</h1>
+    <button onclick="RemoveListener()">Remove Listener</button>
+    <Script>
+        //Obtain element reference
+        let element = document.getElementsByTagName('h1')[0];
+        //Define function for listener
+        function sayHello() {alert("Hello World!"); }
+        //Add listener
+        element.addEventListener("click", sayHello);
+        //Function to remove (must use same function reference)
+        function RemoveListener() {
+            element.removeEventListener("click", sayHello);
+            console.log("Listener removed!");
+        }
+    </Script>
+    
+</body>
+</html>

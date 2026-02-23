@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Events Example</title>
+</head>
+<body>
+    <h1>Common events demonstration</h1>
+    <p>Page loaded! (onload event)</p>
+    <input type="text" id="myInput" onchange="alert('input changed!')">
+     <!--onchange illustration-->
+     <button onclick="alert('Button clicked!')">Click Me</button>
+      <!--onclick illustration-->
+      <p onmouseover="this.style.color='red'" onmouseout="this.style.color='black'">Hover over me!</p>
+      <!--onmouseover/onmouseout illustration-->
+      <script>
+      //onload executes when page loads
+      window.onload = function() { document.body.innerHTML+=
+        "<p>Javascript onload triggered!</p>"; };
+      </script>    
+</body>
+</html>

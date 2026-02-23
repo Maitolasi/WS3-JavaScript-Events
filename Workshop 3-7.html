@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser compatibility</title>
+</head>
+<body>
+    <button id="CompatBtn">Compatible Click</button>
+    <script>
+        var btn = document.getElementById('compatBtn');
+        function compatClick() { alert('Compatible!'); }
+        //Checks for support
+        if (window.addEventListener) {
+        btn.addEventListener('Click', compatClick); //modern Browsers
+    } else if (window.attachEvent) {
+        btn.attachEvent('onclick', compatClick); //Legacy Internet explorer <9
+    }
+    </script>
+    
+</body>
+</html>
